@@ -57,7 +57,7 @@ export default function ProjectCard({ project }: ProjectCardProps) {
               className="inline-flex items-center gap-1.5 rounded-full bg-white px-3.5 py-1 text-xs font-medium text-black transition hover:bg-neutral-200"
             >
               <span>{project.liveLabel ?? "Live Demo"}</span>
-              <span aria-hidden="true">&nearr;</span>
+              <span aria-hidden="true"></span>
             </a>
           ) : (
             <span className="text-xs text-neutral-500">Private build</span>
